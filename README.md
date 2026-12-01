@@ -20,7 +20,7 @@ lake build
 python3 -B scripts/verify_release.py
 ```
 
-On Windows `python` may be used in place of `python3`. The configured default Lake target covers all 18 research modules and the public entry module; the latter is designed to audit the exposed `KuramotoCertificate` declarations for axioms outside `propext`, `Classical.choice`, and `Quot.sound`. [Verification scope and recipes](docs/REPRODUCIBILITY.md) give individual commands and data provenance. The [release verification status](docs/VERIFICATION_STATUS.md) distinguishes earlier direct Lean checks, current exact arithmetic replays, and the pending fresh Lake/CI build.
+On Windows `python` may be used in place of `python3`. The default Lake target covers all 18 research modules and the public entry module, which audits the exposed `KuramotoCertificate` declarations for axioms outside `propext`, `Classical.choice`, and `Quot.sound`. The [successful Ubuntu CI run](https://github.com/JUSTWE-AWAY/kuramoto-stability-certificates/actions/runs/46679428838) completed `lake build --wfail` for all 19 project modules, audited 530 declarations, and passed the standard-library exact certificate checks. [Verification scope and recipes](docs/REPRODUCIBILITY.md) give individual commands and data provenance; the [release verification status](docs/VERIFICATION_STATUS.md) distinguishes the earlier local direct Lean checks from this completed Ubuntu Lake build.
 
 ## Formal certificate scope
 
