@@ -1,0 +1,17 @@
+name = "kuramoto_stability_certificates"
+version = "0.1.0"
+defaultTargets = ["KuramotoStabilityCertificates"]
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
+
+[[lean_lib]]
+name = "KuramotoStabilityCertificates"
+roots = ["KuramotoStabilityCertificates", "KuramotoCore", "KuramotoInput", "KuramotoMatrix",
+  "KuramotoRational", "KuramotoCalibration", "KuramotoNear", "KuramotoNearRational",
+  "KuramotoNearCalibration", "KuramotoBaseline", "KuramotoBlocks", "KuramotoBlocksPD",
+  "KuramotoBlocksGraph", "KuramotoBlocksWitness", "KuramotoBlowup", "KuramotoMacroMatrix",
+  "KuramotoMacroRational", "KuramotoMacroCalibration", "KuramotoS7Replay"]

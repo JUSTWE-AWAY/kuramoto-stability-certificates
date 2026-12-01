@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# Supplied inputs and the license retain their byte identity, including line endings.
+/docs/previous-project-assessments.zh.md -text !eol -whitespace
+/data/*.json -text !eol -whitespace
+/LICENSE -text !eol -whitespace
